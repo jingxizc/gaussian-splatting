@@ -1,0 +1,7 @@
+numpy<2.0 
+plyfile
+tqdm
+joblib
+./submodules/diff-gaussian-rasterization
+./submodules/simple-knn
+./submodules/fused-ssim
